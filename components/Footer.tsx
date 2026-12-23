@@ -86,8 +86,19 @@ export default function Footer() {
           </p>
         </div>
 
-        <div className="flex flex-col items-center justify-between gap-3 border-t border-white/10 py-6 text-sm sm:flex-row">
+        <div className="flex flex-col items-center justify-between gap-3 border-t border-white/10 py-6 text-center text-sm lg:flex-row">
           <p>© 2026 {site.legalName}. All rights reserved.</p>
+          <p>
+            Develop &amp; Marketing Team By{" "}
+            <a
+              href="https://digierapro.com"
+              target="_blank"
+              rel="noopener"
+              className="font-bold text-white transition-colors hover:text-brand-violet"
+            >
+              DIGI ERA PRO
+            </a>
+          </p>
           <p className="flex items-center gap-2">
             <Image src="/images/canada-flag.webp" alt="" width={24} height={12} className="h-3 w-6 rounded-sm" />
             Proudly serving Canadians everywhere
